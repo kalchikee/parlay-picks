@@ -1,6 +1,6 @@
 {
   "wins": 10,
-  "losses": 27,
+  "losses": 28,
   "pushes": 0,
   "history": [
     {
@@ -816,6 +816,28 @@
         }
       ],
       "avg_clv": 0.007
+    },
+    {
+      "date": "2026-11-21",
+      "result": "loss",
+      "legs": [
+        {
+          "title": "Harvard wins",
+          "result": "loss",
+          "clv": -0.69
+        },
+        {
+          "title": "Jake Matthews wins",
+          "result": "loss",
+          "clv": -0.69
+        },
+        {
+          "title": "Manchester City wins",
+          "result": "loss",
+          "clv": -0.71
+        }
+      ],
+      "avg_clv": -0.697
     }
   ]
 }
