@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-22",
+  "legs": [
+    {
+      "ticker": "KXNFLGAME-26NOV22TBDET-DET",
+      "title": "Detroit wins",
+      "series": "KXNFLGAME",
+      "sport": "NFL",
+      "event": "KXNFLGAME-26NOV22TBDET",
+      "game_key": "26NOV22TBDET",
+      "mid": 0.67,
+      "bid": 0.66,
+      "ask": 0.67,
+      "volume": 865196.45,
+      "score": 0.9104038242936924,
+      "close": "2026-11-22T21:00:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV22HULBRI-BRI",
+      "title": "Brighton wins",
+      "series": "KXEPLGAME",
+      "sport": "EPL",
+      "event": "KXEPLGAME-26NOV22HULBRI",
+      "game_key": "26NOV22HULBRI",
+      "mid": 0.65,
+      "bid": 0.64,
+      "ask": 0.65,
+      "volume": 133617.16,
+      "score": 0.8166954078897655,
+      "close": "2026-11-22T17:00:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXNHLGAME-26NOV22CARNYR-CAR",
+      "title": "Carolina wins",
+      "series": "KXNHLGAME",
+      "sport": "NHL",
+      "event": "KXNHLGAME-26NOV22CARNYR",
+      "game_key": "26NOV22CARNYR",
+      "mid": 0.59,
+      "bid": 0.59,
+      "ask": 0.6,
+      "volume": 9629.37,
+      "score": 0.6119532624802198,
+      "close": "2026-11-22T20:30:00Z",
+      "result": ""
+    }
+  ]
+}
