@@ -1,6 +1,6 @@
 {
   "wins": 10,
-  "losses": 28,
+  "losses": 29,
   "pushes": 0,
   "history": [
     {
@@ -838,6 +838,28 @@
         }
       ],
       "avg_clv": -0.697
+    },
+    {
+      "date": "2026-11-22",
+      "result": "loss",
+      "legs": [
+        {
+          "title": "Detroit wins",
+          "result": "win",
+          "clv": 0.33
+        },
+        {
+          "title": "Brighton wins",
+          "result": "loss",
+          "clv": -0.65
+        },
+        {
+          "title": "Carolina wins",
+          "result": "win",
+          "clv": 0.41
+        }
+      ],
+      "avg_clv": 0.03
     }
   ]
 }
