@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-27",
+  "legs": [
+    {
+      "ticker": "KXNFLGAME-26NOV27DENPIT-DEN",
+      "title": "Denver wins",
+      "series": "KXNFLGAME",
+      "sport": "NFL",
+      "event": "KXNFLGAME-26NOV27DENPIT",
+      "game_key": "26NOV27DENPIT",
+      "mid": 0.69,
+      "bid": 0.68,
+      "ask": 0.69,
+      "volume": 2550667.25,
+      "score": 0.9458333333333337,
+      "close": "2026-11-27T23:00:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXNCAAFGAME-26NOV27FLAFSU-FLA",
+      "title": "Florida wins",
+      "series": "KXNCAAFGAME",
+      "sport": "NCAAF",
+      "event": "KXNCAAFGAME-26NOV27FLAFSU",
+      "game_key": "26NOV27FLAFSU",
+      "mid": 0.68,
+      "bid": 0.67,
+      "ask": 0.68,
+      "volume": 70344.91,
+      "score": 0.9074077559444145,
+      "close": "2026-11-27T23:30:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXNHLGAME-26NOV27VANPHI-PHI",
+      "title": "Philadelphia wins",
+      "series": "KXNHLGAME",
+      "sport": "NHL",
+      "event": "KXNHLGAME-26NOV27VANPHI",
+      "game_key": "26NOV27VANPHI",
+      "mid": 0.69,
+      "bid": 0.68,
+      "ask": 0.69,
+      "volume": 990.19,
+      "score": 0.8456906178682143,
+      "close": "2026-11-27T23:00:00Z",
+      "result": ""
+    }
+  ]
+}
