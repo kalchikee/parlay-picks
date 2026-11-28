@@ -1,6 +1,6 @@
 {
   "wins": 10,
-  "losses": 29,
+  "losses": 30,
   "pushes": 0,
   "history": [
     {
@@ -860,6 +860,28 @@
         }
       ],
       "avg_clv": 0.03
+    },
+    {
+      "date": "2026-11-27",
+      "result": "loss",
+      "legs": [
+        {
+          "title": "Denver wins",
+          "result": "loss",
+          "clv": -0.69
+        },
+        {
+          "title": "Florida wins",
+          "result": "win",
+          "clv": 0.32
+        },
+        {
+          "title": "Philadelphia wins",
+          "result": "win",
+          "clv": 0.31
+        }
+      ],
+      "avg_clv": -0.02
     }
   ]
 }
