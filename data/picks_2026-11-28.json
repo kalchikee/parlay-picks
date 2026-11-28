@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-28",
+  "legs": [
+    {
+      "ticker": "KXNCAAFGAME-26NOV28MRSHULM-MRSH",
+      "title": "Marshall wins",
+      "series": "KXNCAAFGAME",
+      "sport": "NCAAF",
+      "event": "KXNCAAFGAME-26NOV28MRSHULM",
+      "game_key": "26NOV28MRSHULM",
+      "mid": 0.69,
+      "bid": 0.68,
+      "ask": 0.69,
+      "volume": 107074.09,
+      "score": 0.913489479736918,
+      "close": "2026-11-28T23:00:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV28LEECOV-LEE",
+      "title": "Leeds United wins",
+      "series": "KXEPLGAME",
+      "sport": "EPL",
+      "event": "KXEPLGAME-26NOV28LEECOV",
+      "game_key": "26NOV28LEECOV",
+      "mid": 0.66,
+      "bid": 0.65,
+      "ask": 0.66,
+      "volume": 31803.25,
+      "score": 0.829249050105293,
+      "close": "2026-11-28T18:00:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXNCAAMBSPREAD-26NOV28UTRGVUNLV-UNLV7",
+      "title": "UNLV wins by over 6.5 points",
+      "series": "KXNCAAMBSPREAD",
+      "sport": "NCAAM Spread",
+      "event": "KXNCAAMBSPREAD-26NOV28UTRGVUNLV",
+      "game_key": "26NOV28UTRGVUNLV",
+      "mid": 0.66,
+      "bid": 0.64,
+      "ask": 0.68,
+      "volume": 64.88,
+      "score": 0.643737028040103,
+      "close": "2026-11-28T23:00:00Z",
+      "result": ""
+    }
+  ]
+}
