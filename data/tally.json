@@ -1,5 +1,5 @@
 {
-  "wins": 10,
+  "wins": 11,
   "losses": 30,
   "pushes": 0,
   "history": [
@@ -882,6 +882,28 @@
         }
       ],
       "avg_clv": -0.02
+    },
+    {
+      "date": "2026-11-28",
+      "result": "win",
+      "legs": [
+        {
+          "title": "Marshall wins",
+          "result": "win",
+          "clv": 0.31
+        },
+        {
+          "title": "Leeds United wins",
+          "result": "win",
+          "clv": 0.34
+        },
+        {
+          "title": "UNLV wins by over 6.5 points",
+          "result": "win",
+          "clv": 0.34
+        }
+      ],
+      "avg_clv": 0.33
     }
   ]
 }
