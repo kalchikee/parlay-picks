@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-29",
+  "legs": [
+    {
+      "ticker": "KXNFLGAME-26NOV29NYGIND-NYG",
+      "title": "New York G wins",
+      "series": "KXNFLGAME",
+      "sport": "NFL",
+      "event": "KXNFLGAME-26NOV29NYGIND",
+      "game_key": "26NOV29NYGIND",
+      "mid": 0.69,
+      "bid": 0.69,
+      "ask": 0.7,
+      "volume": 258504.17,
+      "score": 0.8929155851069027,
+      "close": "2026-11-29T21:00:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXNHLGAME-26NOV29MINCHI-MIN",
+      "title": "Minnesota wins",
+      "series": "KXNHLGAME",
+      "sport": "NHL",
+      "event": "KXNHLGAME-26NOV29MINCHI",
+      "game_key": "26NOV29MINCHI",
+      "mid": 0.69,
+      "bid": 0.69,
+      "ask": 0.7,
+      "volume": 4984.63,
+      "score": 0.8357544308985405,
+      "close": "2026-11-29T22:00:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV29BRINEW-BRI",
+      "title": "Brighton wins",
+      "series": "KXEPLGAME",
+      "sport": "EPL",
+      "event": "KXEPLGAME-26NOV29BRINEW",
+      "game_key": "26NOV29BRINEW",
+      "mid": 0.62,
+      "bid": 0.62,
+      "ask": 0.63,
+      "volume": 40495.8,
+      "score": 0.7327469994310976,
+      "close": "2026-11-29T17:05:00Z",
+      "result": ""
+    }
+  ]
+}
