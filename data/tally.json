@@ -1,6 +1,6 @@
 {
   "wins": 11,
-  "losses": 30,
+  "losses": 31,
   "pushes": 0,
   "history": [
     {
@@ -904,6 +904,28 @@
         }
       ],
       "avg_clv": 0.33
+    },
+    {
+      "date": "2026-11-29",
+      "result": "loss",
+      "legs": [
+        {
+          "title": "New York G wins",
+          "result": "win",
+          "clv": 0.31
+        },
+        {
+          "title": "Minnesota wins",
+          "result": "loss",
+          "clv": -0.69
+        },
+        {
+          "title": "Brighton wins",
+          "result": "loss",
+          "clv": -0.62
+        }
+      ],
+      "avg_clv": -0.333
     }
   ]
 }
