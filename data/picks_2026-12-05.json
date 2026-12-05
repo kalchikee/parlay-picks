@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-05",
+  "legs": [
+    {
+      "ticker": "KXNCAAFGAME-26DEC05TNTCYSU-YSU",
+      "title": "Youngstown St. wins",
+      "series": "KXNCAAFGAME",
+      "sport": "NCAAF",
+      "event": "KXNCAAFGAME-26DEC05TNTCYSU",
+      "game_key": "26DEC05TNTCYSU",
+      "mid": 0.73,
+      "bid": 0.73,
+      "ask": 0.74,
+      "volume": 139777.27,
+      "score": 0.7506812184661205,
+      "close": "2026-12-05T20:00:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXNHLGAME-26DEC05DETBOS-BOS",
+      "title": "Boston wins",
+      "series": "KXNHLGAME",
+      "sport": "NHL",
+      "event": "KXNHLGAME-26DEC05DETBOS",
+      "game_key": "26DEC05DETBOS",
+      "mid": 0.76,
+      "bid": 0.75,
+      "ask": 0.76,
+      "volume": 130293.02,
+      "score": 0.6829973716834664,
+      "close": "2026-12-05T21:00:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC05NFOBRI-TIE",
+      "title": "Tie is the result",
+      "series": "KXEPLGAME",
+      "sport": "EPL",
+      "event": "KXEPLGAME-26DEC05NFOBRI",
+      "game_key": "26DEC05NFOBRI",
+      "mid": 0.6,
+      "bid": 0.6,
+      "ask": 0.61,
+      "volume": 95014.97,
+      "score": 0.6784264011854901,
+      "close": "2026-12-05T20:30:00Z",
+      "result": ""
+    }
+  ]
+}
