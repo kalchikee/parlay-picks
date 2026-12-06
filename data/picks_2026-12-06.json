@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-06",
+  "legs": [
+    {
+      "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
+      "title": "Jacksonville wins",
+      "series": "KXNFLGAME",
+      "sport": "NFL",
+      "event": "KXNFLGAME-26DEC06JACCHI",
+      "game_key": "26DEC06JACCHI",
+      "mid": 0.66,
+      "bid": 0.65,
+      "ask": 0.66,
+      "volume": 2376084.95,
+      "score": 0.8791666666666664,
+      "close": "2026-12-06T21:00:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXNCAAMBSPREAD-26DEC06ULLTULN-TULN3",
+      "title": "Tulane wins by over 2.5 points",
+      "series": "KXNCAAMBSPREAD",
+      "sport": "NCAAM Spread",
+      "event": "KXNCAAMBSPREAD-26DEC06ULLTULN",
+      "game_key": "26DEC06ULLTULN",
+      "mid": 0.62,
+      "bid": 0.62,
+      "ask": 0.63,
+      "volume": 1432.23,
+      "score": 0.6843670922124219,
+      "close": "2026-12-06T22:00:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC06PHXHOU-HOU",
+      "title": "Houston wins",
+      "series": "KXNBAGAME",
+      "sport": "NBA",
+      "event": "KXNBAGAME-26DEC06PHXHOU",
+      "game_key": "26DEC06PHXHOU",
+      "mid": 0.78,
+      "bid": 0.77,
+      "ask": 0.78,
+      "volume": 95668.54,
+      "score": 0.6118589715411388,
+      "close": "2026-12-06T23:30:00Z",
+      "result": ""
+    }
+  ]
+}
