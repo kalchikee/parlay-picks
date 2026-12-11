@@ -1,5 +1,5 @@
 {
-  "wins": 11,
+  "wins": 12,
   "losses": 31,
   "pushes": 0,
   "history": [
@@ -926,6 +926,28 @@
         }
       ],
       "avg_clv": -0.333
+    },
+    {
+      "date": "2026-12-11",
+      "result": "win",
+      "legs": [
+        {
+          "title": "Minnesota wins",
+          "result": "win",
+          "clv": 0.31
+        },
+        {
+          "title": "Washington wins by over 2.5 goals",
+          "result": "win",
+          "clv": 0.35
+        },
+        {
+          "title": "Golden State wins",
+          "result": "win",
+          "clv": 0.39
+        }
+      ],
+      "avg_clv": 0.35
     }
   ]
 }
