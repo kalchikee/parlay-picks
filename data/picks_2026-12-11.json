@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-11",
+  "legs": [
+    {
+      "ticker": "KXNFLGAME-26DEC10MINNE-MIN",
+      "title": "Minnesota wins",
+      "series": "KXNFLGAME",
+      "sport": "NFL",
+      "event": "KXNFLGAME-26DEC10MINNE",
+      "game_key": "26DEC10MINNE",
+      "mid": 0.69,
+      "bid": 0.68,
+      "ask": 0.69,
+      "volume": 18669576.24,
+      "score": 0.9458333333333337,
+      "close": "2026-12-11T04:15:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXNHLSPREAD-26DEC10WSHSEA-WSH3",
+      "title": "Washington wins by over 2.5 goals",
+      "series": "KXNHLSPREAD",
+      "sport": "NHL Spread",
+      "event": "KXNHLSPREAD-26DEC10WSHSEA",
+      "game_key": "26DEC10WSHSEA",
+      "mid": 0.65,
+      "bid": 0.64,
+      "ask": 0.65,
+      "volume": 1845.66,
+      "score": 0.7547050566696614,
+      "close": "2026-12-11T05:30:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC10DENGSW-GSW",
+      "title": "Golden State wins",
+      "series": "KXNBAGAME",
+      "sport": "NBA",
+      "event": "KXNBAGAME-26DEC10DENGSW",
+      "game_key": "26DEC10DENGSW",
+      "mid": 0.61,
+      "bid": 0.61,
+      "ask": 0.62,
+      "volume": 1720184.93,
+      "score": 0.7458333333333331,
+      "close": "2026-12-11T06:00:00Z",
+      "result": ""
+    }
+  ]
+}
