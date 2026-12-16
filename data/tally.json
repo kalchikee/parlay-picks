@@ -1,5 +1,5 @@
 {
-  "wins": 12,
+  "wins": 13,
   "losses": 31,
   "pushes": 0,
   "history": [
@@ -948,6 +948,28 @@
         }
       ],
       "avg_clv": 0.35
+    },
+    {
+      "date": "2026-12-16",
+      "result": "win",
+      "legs": [
+        {
+          "title": "Denver wins",
+          "result": "win",
+          "clv": 0.31
+        },
+        {
+          "title": "Washington wins",
+          "result": "win",
+          "clv": 0.24
+        },
+        {
+          "title": "North Texas wins",
+          "result": "win",
+          "clv": 0.23
+        }
+      ],
+      "avg_clv": 0.26
     }
   ]
 }
