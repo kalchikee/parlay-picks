@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-16",
+  "legs": [
+    {
+      "ticker": "KXNBAGAME-26DEC15DENPOR-DEN",
+      "title": "Denver wins",
+      "series": "KXNBAGAME",
+      "sport": "NBA",
+      "event": "KXNBAGAME-26DEC15DENPOR",
+      "game_key": "26DEC15DENPOR",
+      "mid": 0.69,
+      "bid": 0.69,
+      "ask": 0.7,
+      "volume": 3126253.22,
+      "score": 0.9125000000000003,
+      "close": "2026-12-16T07:00:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXNHLGAME-26DEC15WSHDAL-WSH",
+      "title": "Washington wins",
+      "series": "KXNHLGAME",
+      "sport": "NHL",
+      "event": "KXNHLGAME-26DEC15WSHDAL",
+      "game_key": "26DEC15WSHDAL",
+      "mid": 0.76,
+      "bid": 0.75,
+      "ask": 0.76,
+      "volume": 387172.53,
+      "score": 0.698763484547122,
+      "close": "2026-12-16T05:30:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC15UNTBUFF-UNT",
+      "title": "North Texas wins",
+      "series": "KXNCAAFGAME",
+      "sport": "NCAAF",
+      "event": "KXNCAAFGAME-26DEC15UNTBUFF",
+      "game_key": "26DEC15UNTBUFF",
+      "mid": 0.77,
+      "bid": 0.76,
+      "ask": 0.77,
+      "volume": 4261920.68,
+      "score": 0.6791666666666667,
+      "close": "2026-12-16T05:00:00Z",
+      "result": ""
+    }
+  ]
+}
