@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-18",
+  "legs": [
+    {
+      "ticker": "KXNCAAFGAME-26DEC18CONNFAU-CONN",
+      "title": "UConn wins",
+      "series": "KXNCAAFGAME",
+      "sport": "NCAAF",
+      "event": "KXNCAAFGAME-26DEC18CONNFAU",
+      "game_key": "26DEC18CONNFAU",
+      "mid": 0.73,
+      "bid": 0.73,
+      "ask": 0.74,
+      "volume": 1065846.91,
+      "score": 0.7791666666666668,
+      "close": "2026-12-18T19:00:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXNHLGAME-26DEC18CHIOTT-OTT",
+      "title": "Ottawa wins",
+      "series": "KXNHLGAME",
+      "sport": "NHL",
+      "event": "KXNHLGAME-26DEC18CHIOTT",
+      "game_key": "26DEC18CHIOTT",
+      "mid": 0.76,
+      "bid": 0.75,
+      "ask": 0.76,
+      "volume": 66142.17,
+      "score": 0.6731826146398419,
+      "close": "2026-12-18T21:00:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC18CINALA-ALA",
+      "title": "Alabama wins",
+      "series": "KXNCAAFGAME",
+      "sport": "NCAAF",
+      "event": "KXNCAAFGAME-26DEC18CINALA",
+      "game_key": "26DEC18CINALA",
+      "mid": 0.84,
+      "bid": 0.84,
+      "ask": 0.85,
+      "volume": 468123.19,
+      "score": 0.4015120051948538,
+      "close": "2026-12-18T22:30:00Z",
+      "result": ""
+    }
+  ]
+}
