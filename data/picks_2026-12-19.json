@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-19",
+  "legs": [
+    {
+      "ticker": "KXNHLGAME-26DEC19CGYFLA-FLA",
+      "title": "Florida wins",
+      "series": "KXNHLGAME",
+      "sport": "NHL",
+      "event": "KXNHLGAME-26DEC19CGYFLA",
+      "game_key": "26DEC19CGYFLA",
+      "mid": 0.69,
+      "bid": 0.69,
+      "ask": 0.7,
+      "volume": 9802.55,
+      "score": 0.8455446355396556,
+      "close": "2026-12-19T21:00:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC19IOWATENN-TENN",
+      "title": "Tennessee wins",
+      "series": "KXNCAAFGAME",
+      "sport": "NCAAF",
+      "event": "KXNCAAFGAME-26DEC19IOWATENN",
+      "game_key": "26DEC19IOWATENN",
+      "mid": 0.64,
+      "bid": 0.63,
+      "ask": 0.64,
+      "volume": 1298828.88,
+      "score": 0.8124999999999998,
+      "close": "2026-12-19T20:00:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC19BOUCOV-BOU",
+      "title": "Bournemouth wins",
+      "series": "KXEPLGAME",
+      "sport": "EPL",
+      "event": "KXEPLGAME-26DEC19BOUCOV",
+      "game_key": "26DEC19BOUCOV",
+      "mid": 0.64,
+      "bid": 0.63,
+      "ask": 0.64,
+      "volume": 101371.26,
+      "score": 0.7793638281538915,
+      "close": "2026-12-19T18:00:00Z",
+      "result": ""
+    }
+  ]
+}
