@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-20",
+  "legs": [
+    {
+      "ticker": "KXEPLGAME-26DEC20ARSMUN-ARS",
+      "title": "Arsenal wins",
+      "series": "KXEPLGAME",
+      "sport": "EPL",
+      "event": "KXEPLGAME-26DEC20ARSMUN",
+      "game_key": "26DEC20ARSMUN",
+      "mid": 0.69,
+      "bid": 0.69,
+      "ask": 0.7,
+      "volume": 422812.19,
+      "score": 0.9000382499953063,
+      "close": "2026-12-20T19:30:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC20ATLWAS-WAS",
+      "title": "Washington wins",
+      "series": "KXNFLGAME",
+      "sport": "NFL",
+      "event": "KXNFLGAME-26DEC20ATLWAS",
+      "game_key": "26DEC20ATLWAS",
+      "mid": 0.7,
+      "bid": 0.7,
+      "ask": 0.71,
+      "volume": 479624.56,
+      "score": 0.8685300471263887,
+      "close": "2026-12-20T21:00:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC20HOUTOR-HOU",
+      "title": "Houston wins",
+      "series": "KXNBAGAME",
+      "sport": "NBA",
+      "event": "KXNBAGAME-26DEC20HOUTOR",
+      "game_key": "26DEC20HOUTOR",
+      "mid": 0.73,
+      "bid": 0.73,
+      "ask": 0.74,
+      "volume": 31572.16,
+      "score": 0.7291434765012443,
+      "close": "2026-12-20T23:30:00Z",
+      "result": ""
+    }
+  ]
+}
