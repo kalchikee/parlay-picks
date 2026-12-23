@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-23",
+  "legs": [
+    {
+      "ticker": "KXNCAAFGAME-26DEC23ULLJVST-ULL",
+      "title": "Louisiana wins",
+      "series": "KXNCAAFGAME",
+      "sport": "NCAAF",
+      "event": "KXNCAAFGAME-26DEC23ULLJVST",
+      "game_key": "26DEC23ULLJVST",
+      "mid": 0.68,
+      "bid": 0.67,
+      "ask": 0.68,
+      "volume": 417853.43,
+      "score": 0.9332007990492057,
+      "close": "2026-12-23T22:00:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXNCAAMBSPREAD-26DEC23OHIORMU-OHIO4",
+      "title": "Ohio wins by over 3.5 points",
+      "series": "KXNCAAMBSPREAD",
+      "sport": "NCAAM Spread",
+      "event": "KXNCAAMBSPREAD-26DEC23OHIORMU",
+      "game_key": "26DEC23OHIORMU",
+      "mid": 0.62,
+      "bid": 0.61,
+      "ask": 0.63,
+      "volume": 4630.58,
+      "score": 0.6471878463890333,
+      "close": "2026-12-23T22:00:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXNCAAMBSPREAD-26DEC23GTWNCONN-CONN7",
+      "title": "UConn wins by over 6.5 points",
+      "series": "KXNCAAMBSPREAD",
+      "sport": "NCAAM Spread",
+      "event": "KXNCAAMBSPREAD-26DEC23GTWNCONN",
+      "game_key": "26DEC23GTWNCONN",
+      "mid": 0.74,
+      "bid": 0.73,
+      "ask": 0.75,
+      "volume": 2499.74,
+      "score": 0.6382631613232366,
+      "close": "2026-12-23T23:00:00Z",
+      "result": ""
+    }
+  ]
+}
