@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-25",
+  "legs": [
+    {
+      "ticker": "KXNBAGAME-26DEC25SASNYK-SAS",
+      "title": "San Antonio wins",
+      "series": "KXNBAGAME",
+      "sport": "NBA",
+      "event": "KXNBAGAME-26DEC25SASNYK",
+      "game_key": "26DEC25SASNYK",
+      "mid": 0.69,
+      "bid": 0.68,
+      "ask": 0.69,
+      "volume": 2083107.52,
+      "score": 0.9458333333333337,
+      "close": "2026-12-25T20:00:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC25GBCHI-CHI",
+      "title": "Chicago wins",
+      "series": "KXNFLGAME",
+      "sport": "NFL",
+      "event": "KXNFLGAME-26DEC25GBCHI",
+      "game_key": "26DEC25GBCHI",
+      "mid": 0.62,
+      "bid": 0.62,
+      "ask": 0.63,
+      "volume": 2620541.48,
+      "score": 0.7791666666666663,
+      "close": "2026-12-25T21:00:00Z",
+      "result": ""
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC25MIABOS-BOS",
+      "title": "Boston wins",
+      "series": "KXNBAGAME",
+      "sport": "NBA",
+      "event": "KXNBAGAME-26DEC25MIABOS",
+      "game_key": "26DEC25MIABOS",
+      "mid": 0.68,
+      "bid": 0.67,
+      "ask": 0.68,
+      "volume": 89761.29,
+      "score": 0.9109363028466299,
+      "close": "2026-12-25T22:30:00Z",
+      "result": ""
+    }
+  ]
+}
